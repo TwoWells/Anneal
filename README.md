@@ -2,6 +2,16 @@
 
 Proactive AUR rebuild management for Arch Linux.
 
+## Status: archived (December 2026)
+
+I'm retiring Anneal. The signal-to-noise ratio was too low to keep
+maintaining it.
+
+The v0.2.6 release stays up but is unsupported: it bundles a SQLite with a
+known vulnerability
+([RUSTSEC-2026-0459](https://rustsec.org/advisories/RUSTSEC-2026-0459)).
+Its AUR packages (`anneal`, `anneal-bin`, `anneal-git`) are being removed.
+
 ## Overview
 
 Anneal monitors package upgrades and marks AUR packages that may need rebuilding when their dependencies change. Unlike reactive tools that detect broken packages after the fact, Anneal works proactively at upgrade time.
